@@ -1,5 +1,5 @@
-[Procedure of adding procedures](Procedures/AddingProcedures)
+[Procedure of adding procedures](Procedures:AddingProcedures)
 
-[Accepted procedures](Procedures/Accepted)
+[Accepted procedures](Procedures:Accepted)
 
-[Proposed procedures](Procedures/Proposed)
+[Proposed procedures](Procedures:Proposed)
